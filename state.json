@@ -39,7 +39,8 @@
     "https://car-care.center/services/detailing/car-roof-upholstery/",
     "https://car-care.center/services/detailing/seat-upholstery/",
     "https://car-care.center/services/detailing/car-door-leather-repair/",
-    "https://car-care.center/services/detailing/car-leather-repair/"
+    "https://car-care.center/services/detailing/car-leather-repair/",
+    "https://car-care.center/services/car-service/car-suspension-repair/"
   ],
   "episodes": [
     {
@@ -1259,6 +1260,27 @@
       "pub_date": "Fri, 27 Nov 2026 19:14:27 +0000",
       "duration_sec": 172,
       "bytes": 2764135
+    },
+    {
+      "file": "2026-11-28-car-suspension-repair-in-dubai.mp3",
+      "video": "2026-11-28-car-suspension-repair-in-dubai.mp4",
+      "srt": "2026-11-28-car-suspension-repair-in-dubai.srt",
+      "title": "Car Suspension Repair Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Car Suspension Repair at Desert Diamond in Dubai: https://car-care.center/services/car-service/car-suspension-repair/",
+      "youtube_title": "Review of Car Suspension Repair at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/UHkETptLSRA",
+      "plan": {
+        "story": "before-sale",
+        "guest": "chinese-couple",
+        "expert_topic": "wash-frequency",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/car-service/car-suspension-repair/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/car_suspension_repair_2-2.webp",
+      "pub_date": "Sat, 28 Nov 2026 17:52:36 +0000",
+      "duration_sec": 190,
+      "bytes": 3052519
     }
   ]
 }
