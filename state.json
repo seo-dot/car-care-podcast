@@ -40,7 +40,8 @@
     "https://car-care.center/services/detailing/seat-upholstery/",
     "https://car-care.center/services/detailing/car-door-leather-repair/",
     "https://car-care.center/services/detailing/car-leather-repair/",
-    "https://car-care.center/services/car-service/car-suspension-repair/"
+    "https://car-care.center/services/car-service/car-suspension-repair/",
+    "https://car-care.center/services/car-service/oil-change-car-service/"
   ],
   "episodes": [
     {
@@ -1281,6 +1282,27 @@
       "pub_date": "Sat, 28 Nov 2026 17:52:36 +0000",
       "duration_sec": 190,
       "bytes": 3052519
+    },
+    {
+      "file": "2026-11-29-car-oil-change-service-in-dubai.mp3",
+      "video": "2026-11-29-car-oil-change-service-in-dubai.mp4",
+      "srt": "2026-11-29-car-oil-change-service-in-dubai.srt",
+      "title": "Oil Change Before the Big Trip",
+      "description": "Car Detailing Podcast: a guest's experience with Car Oil Change Service at Desert Diamond in Dubai: https://car-care.center/services/car-service/oil-change-car-service/",
+      "youtube_title": "Review of Car Oil Change Service at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/qVAwxoCxpEw",
+      "plan": {
+        "story": "special-occasion",
+        "guest": "emirati-local",
+        "expert_topic": "interior-care",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/car-service/oil-change-car-service/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/oil-change-car-service-2-2.webp",
+      "pub_date": "Sun, 29 Nov 2026 18:21:23 +0000",
+      "duration_sec": 357,
+      "bytes": 5722855
     }
   ]
 }
