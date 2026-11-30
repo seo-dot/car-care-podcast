@@ -41,7 +41,8 @@
     "https://car-care.center/services/detailing/car-door-leather-repair/",
     "https://car-care.center/services/detailing/car-leather-repair/",
     "https://car-care.center/services/car-service/car-suspension-repair/",
-    "https://car-care.center/services/car-service/oil-change-car-service/"
+    "https://car-care.center/services/car-service/oil-change-car-service/",
+    "https://car-care.center/services/car-service/car-ac-repair/"
   ],
   "episodes": [
     {
@@ -1303,6 +1304,27 @@
       "pub_date": "Sun, 29 Nov 2026 18:21:23 +0000",
       "duration_sec": 357,
       "bytes": 5722855
+    },
+    {
+      "file": "2026-11-30-car-ac-repair-in-dubai.mp3",
+      "video": "2026-11-30-car-ac-repair-in-dubai.mp4",
+      "srt": "2026-11-30-car-ac-repair-in-dubai.srt",
+      "title": "Car AC Repair in Dubai",
+      "description": "Car Detailing Podcast: a guest's experience with Car AC Repair at Desert Diamond in Dubai: https://car-care.center/services/car-service/car-ac-repair/",
+      "youtube_title": "Review of Car AC Repair at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/IyvEHE1PwrU",
+      "plan": {
+        "story": "summer-heat",
+        "guest": "uk-solo",
+        "expert_topic": "tint-benefits",
+        "segment": "care-lifehack",
+        "giveaway": true
+      },
+      "source_url": "https://car-care.center/services/car-service/car-ac-repair/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/Car_AC_Repair_1-3.webp",
+      "pub_date": "Mon, 30 Nov 2026 22:58:00 +0000",
+      "duration_sec": 264,
+      "bytes": 4235239
     }
   ]
 }
