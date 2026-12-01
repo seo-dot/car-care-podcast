@@ -42,7 +42,8 @@
     "https://car-care.center/services/detailing/car-leather-repair/",
     "https://car-care.center/services/car-service/car-suspension-repair/",
     "https://car-care.center/services/car-service/oil-change-car-service/",
-    "https://car-care.center/services/car-service/car-ac-repair/"
+    "https://car-care.center/services/car-service/car-ac-repair/",
+    "https://car-care.center/services/car-service/spark-plug-replacement/"
   ],
   "episodes": [
     {
@@ -1325,6 +1326,27 @@
       "pub_date": "Mon, 30 Nov 2026 22:58:00 +0000",
       "duration_sec": 264,
       "bytes": 4235239
+    },
+    {
+      "file": "2026-12-01-spark-plug-replacement-in-dubai.mp3",
+      "video": "2026-12-01-spark-plug-replacement-in-dubai.mp4",
+      "srt": "2026-12-01-spark-plug-replacement-in-dubai.srt",
+      "title": "Spark Plug Replacement: Smooth Starts & Better Mileage",
+      "description": "Car Detailing Podcast: a guest's experience with Spark Plug Replacement at Desert Diamond in Dubai: https://car-care.center/services/car-service/spark-plug-replacement/",
+      "youtube_title": "Review of Spark Plug Replacement at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/CFeIJr8Aock",
+      "plan": {
+        "story": "fix-damage",
+        "guest": "german-couple",
+        "expert_topic": "swirl-marks",
+        "segment": "before-after",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/car-service/spark-plug-replacement/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/Spark_Plug_Replacement_1-2.webp",
+      "pub_date": "Tue, 01 Dec 2026 04:16:14 +0000",
+      "duration_sec": 254,
+      "bytes": 4076647
     }
   ]
 }
