@@ -44,7 +44,8 @@
     "https://car-care.center/services/car-service/oil-change-car-service/",
     "https://car-care.center/services/car-service/car-ac-repair/",
     "https://car-care.center/services/car-service/spark-plug-replacement/",
-    "https://car-care.center/services/car-service/water-pump-change/"
+    "https://car-care.center/services/car-service/water-pump-change/",
+    "https://car-care.center/services/tire-fitting/car-tyre-puncture-repair/"
   ],
   "episodes": [
     {
@@ -1369,6 +1370,27 @@
       "pub_date": "Thu, 03 Dec 2026 12:08:37 +0000",
       "duration_sec": 375,
       "bytes": 6003943
+    },
+    {
+      "file": "2026-12-04-car-tyre-puncture-repair-in-dubai.mp3",
+      "video": "2026-12-04-car-tyre-puncture-repair-in-dubai.mp4",
+      "srt": "2026-12-04-car-tyre-puncture-repair-in-dubai.srt",
+      "title": "Car Tyre Puncture Repair Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Car Tyre Puncture Repair at Desert Diamond in Dubai: https://car-care.center/services/tire-fitting/car-tyre-puncture-repair/",
+      "youtube_title": "Review of Car Tyre Puncture Repair at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/sIcRcborzAk",
+      "plan": {
+        "story": "daily-driver",
+        "guest": "saudi-local",
+        "expert_topic": "sun-heat",
+        "segment": "service-duel",
+        "giveaway": true
+      },
+      "source_url": "https://car-care.center/services/tire-fitting/car-tyre-puncture-repair/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/car_tyre_puncture_repair_1-2.webp",
+      "pub_date": "Fri, 04 Dec 2026 21:42:27 +0000",
+      "duration_sec": 232,
+      "bytes": 3728743
     }
   ]
 }
