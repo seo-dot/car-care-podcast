@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/car-care-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:33:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:20:11 +0000</lastBuildDate>
     <itunes:author>Desert Diamond</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/car-care-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Detailing Podcast — real customer experiences with premium car detailing at Desert Diamond in Dubai and Abu Dhabi: ceramic coating, PPF, wrapping, tinting, polishing and more. Book at https://car-care.center</itunes:summary>
+    <item>
+      <title>Furniture Upholstery: A French Couple's Refresh</title>
+      <link>https://car-care.center/services/furniture-upholstery/</link>
+      <description>Car Detailing Podcast: a guest's experience with Furniture Upholstery at Desert Diamond in Dubai: https://car-care.center/services/furniture-upholstery/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/car-care-podcast/episodes/2026-12-06-furniture-upholstery-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/car-care-podcast/episodes/2026-12-06-furniture-upholstery-in-dubai.mp3" length="6216295" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 18:20:11 +0000</pubDate>
+      <itunes:duration>06:28</itunes:duration>
+    </item>
     <item>
       <title>Car Body Kits Installation Experience</title>
       <link>https://car-care.center/services/detailing/car-body-kits-installation/</link>
