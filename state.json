@@ -47,7 +47,8 @@
     "https://car-care.center/services/car-service/water-pump-change/",
     "https://car-care.center/services/tire-fitting/car-tyre-puncture-repair/",
     "https://car-care.center/services/detailing/car-body-kits-installation/",
-    "https://car-care.center/services/furniture-upholstery/"
+    "https://car-care.center/services/furniture-upholstery/",
+    "https://car-care.center/services/carbon-fiber/"
   ],
   "episodes": [
     {
@@ -1435,6 +1436,27 @@
       "pub_date": "Sun, 06 Dec 2026 18:20:11 +0000",
       "duration_sec": 388,
       "bytes": 6216295
+    },
+    {
+      "file": "2026-12-07-carbon-fiber-wrapping-service-in-dubai.mp3",
+      "video": "2026-12-07-carbon-fiber-wrapping-service-in-dubai.mp4",
+      "srt": "2026-12-07-carbon-fiber-wrapping-service-in-dubai.srt",
+      "title": "Carbon Fiber Wrap Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Carbon Fiber Wrapping Service at Desert Diamond in Dubai: https://car-care.center/services/carbon-fiber/",
+      "youtube_title": "Review of Carbon Fiber Wrapping Service at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/VUHvjCVr4Cg",
+      "plan": {
+        "story": "special-occasion",
+        "guest": "russian-expat",
+        "expert_topic": "wash-frequency",
+        "segment": "myth-busting",
+        "giveaway": true
+      },
+      "source_url": "https://car-care.center/services/carbon-fiber/",
+      "image": "https://car-care.center/wp-content/uploads/2025/07/carbon_17-5.webp",
+      "pub_date": "Mon, 07 Dec 2026 23:24:47 +0000",
+      "duration_sec": 324,
+      "bytes": 5200231
     }
   ]
 }
