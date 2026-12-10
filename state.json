@@ -49,7 +49,8 @@
     "https://car-care.center/services/detailing/car-body-kits-installation/",
     "https://car-care.center/services/furniture-upholstery/",
     "https://car-care.center/services/carbon-fiber/",
-    "https://car-care.center/services/detailing/car-customization/"
+    "https://car-care.center/services/detailing/car-customization/",
+    "https://car-care.center/services/detailing/car-headlight-restoration/"
   ],
   "episodes": [
     {
@@ -1479,6 +1480,27 @@
       "pub_date": "Tue, 08 Dec 2026 03:14:51 +0000",
       "duration_sec": 438,
       "bytes": 7013479
+    },
+    {
+      "file": "2026-12-10-car-headlight-restoration-in-dubai.mp3",
+      "video": "2026-12-10-car-headlight-restoration-in-dubai.mp4",
+      "srt": "2026-12-10-car-headlight-restoration-in-dubai.srt",
+      "title": "Car Headlight Restoration Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Car Headlight Restoration at Desert Diamond in Dubai: https://car-care.center/services/detailing/car-headlight-restoration/",
+      "youtube_title": "Review of Car Headlight Restoration at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/ss-WtTJURo0",
+      "plan": {
+        "story": "fix-damage",
+        "guest": "chinese-couple",
+        "expert_topic": "tint-benefits",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/detailing/car-headlight-restoration/",
+      "image": "https://car-care.center/wp-content/uploads/2025/05/headlight_restoration_6-2.webp",
+      "pub_date": "Thu, 10 Dec 2026 00:27:58 +0000",
+      "duration_sec": 215,
+      "bytes": 3455719
     }
   ]
 }

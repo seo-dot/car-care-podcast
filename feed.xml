@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/car-care-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:14:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:27:58 +0000</lastBuildDate>
     <itunes:author>Desert Diamond</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/car-care-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Detailing Podcast — real customer experiences with premium car detailing at Desert Diamond in Dubai and Abu Dhabi: ceramic coating, PPF, wrapping, tinting, polishing and more. Book at https://car-care.center</itunes:summary>
+    <item>
+      <title>Car Headlight Restoration Experience</title>
+      <link>https://car-care.center/services/detailing/car-headlight-restoration/</link>
+      <description>Car Detailing Podcast: a guest's experience with Car Headlight Restoration at Desert Diamond in Dubai: https://car-care.center/services/detailing/car-headlight-restoration/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/car-care-podcast/episodes/2026-12-10-car-headlight-restoration-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/car-care-podcast/episodes/2026-12-10-car-headlight-restoration-in-dubai.mp3" length="3455719" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 00:27:58 +0000</pubDate>
+      <itunes:duration>03:35</itunes:duration>
+    </item>
     <item>
       <title>Car Customization Stories from Dubai</title>
       <link>https://car-care.center/services/detailing/car-customization/</link>
