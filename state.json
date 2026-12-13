@@ -52,7 +52,8 @@
     "https://car-care.center/services/detailing/car-customization/",
     "https://car-care.center/services/detailing/car-headlight-restoration/",
     "https://car-care.center/services/car-service/car-brake-pad-replacement/",
-    "https://car-care.center/services/detailing/car-scratch-paint-repair/"
+    "https://car-care.center/services/detailing/car-scratch-paint-repair/",
+    "https://car-care.center/services/detailing/ceramic-paint-protection/"
   ],
   "episodes": [
     {
@@ -1545,6 +1546,27 @@
       "pub_date": "Sat, 12 Dec 2026 02:53:50 +0000",
       "duration_sec": 282,
       "bytes": 4521703
+    },
+    {
+      "file": "2026-12-13-ceramic-car-coating-in-dubai.mp3",
+      "video": "2026-12-13-ceramic-car-coating-in-dubai.mp4",
+      "srt": "2026-12-13-ceramic-car-coating-in-dubai.srt",
+      "title": "Ceramic Car Coating Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Ceramic Car Coating at Desert Diamond in Dubai: https://car-care.center/services/detailing/ceramic-paint-protection/",
+      "youtube_title": "Review of Ceramic Car Coating at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/FIIz_2AUjJI",
+      "plan": {
+        "story": "new-car",
+        "guest": "german-couple",
+        "expert_topic": "sun-heat",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/detailing/ceramic-paint-protection/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/ceramic-paint-protection-3-2.webp",
+      "pub_date": "Sun, 13 Dec 2026 01:37:38 +0000",
+      "duration_sec": 179,
+      "bytes": 2866663
     }
   ]
 }
