@@ -53,7 +53,8 @@
     "https://car-care.center/services/detailing/car-headlight-restoration/",
     "https://car-care.center/services/car-service/car-brake-pad-replacement/",
     "https://car-care.center/services/detailing/car-scratch-paint-repair/",
-    "https://car-care.center/services/detailing/ceramic-paint-protection/"
+    "https://car-care.center/services/detailing/ceramic-paint-protection/",
+    "https://car-care.center/services/upholstery/car-dashboard-upholstery-repair/"
   ],
   "episodes": [
     {
@@ -1567,6 +1568,27 @@
       "pub_date": "Sun, 13 Dec 2026 01:37:38 +0000",
       "duration_sec": 179,
       "bytes": 2866663
+    },
+    {
+      "file": "2026-12-15-car-dashboard-upholstery-in-dubai.mp3",
+      "video": "2026-12-15-car-dashboard-upholstery-in-dubai.mp4",
+      "srt": "2026-12-15-car-dashboard-upholstery-in-dubai.srt",
+      "title": "Dashboard Upholstery: A Guest's Journey",
+      "description": "Car Detailing Podcast: a guest's experience with Car Dashboard Upholstery at Desert Diamond in Dubai: https://car-care.center/services/upholstery/car-dashboard-upholstery-repair/",
+      "youtube_title": "Review of Car Dashboard Upholstery at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/Fi6V1mkSs_Y",
+      "plan": {
+        "story": "before-sale",
+        "guest": "indian-pro",
+        "expert_topic": "ceramic-vs-wax",
+        "segment": "care-lifehack",
+        "giveaway": true
+      },
+      "source_url": "https://car-care.center/services/upholstery/car-dashboard-upholstery-repair/",
+      "image": "https://car-care.center/wp-content/uploads/2026/01/car_dashboard_upholstery.webp",
+      "pub_date": "Tue, 15 Dec 2026 07:08:49 +0000",
+      "duration_sec": 217,
+      "bytes": 3473767
     }
   ]
 }
