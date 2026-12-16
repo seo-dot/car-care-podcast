@@ -19,14 +19,31 @@ def slugify(text):
     return s[:60] or "episode"
 
 
+def _custom_topic():
+    """Разовая тема вручную: TOPIC_TITLE (+ TOPIC_URL — страница сайта с фактами)."""
+    title = os.environ.get("TOPIC_TITLE", "").strip()
+    if not title:
+        return None
+    return title, os.environ.get("TOPIC_URL", "").strip()
+
+
 def run_once(state, slot=0, slots=1):
-    url = fetch_car.pick_next_url(state)
+    custom = _custom_topic()
+    url = (custom[1] or None) if custom else fetch_car.pick_next_url(state)
+    if custom and not url:
+        print("[main] TOPIC_TITLE задан без TOPIC_URL — нужна страница с фактами")
+        return False
     if not url:
         print("[main] новых машин нет — все URL обработаны. Пропускаю.")
         return False
 
     print(f"[main] машина: {url}")
     car = fetch_car.parse_car(url)
+    if custom:
+        # Разовая тема: заголовок свой, факты (цена, описание, фото) — со страницы услуги.
+        car["raw_excerpt"] = (f"Episode focus: {custom[0]}. Keep the episode about this exact "
+                              f"topic and mention it by name. Facts: " + car.get("raw_excerpt", ""))
+        car["title"] = custom[0]
     print(f"[main] распознано: {car['title']} | {car.get('price')}")
 
     episode_index = len(state.get("episodes", []))
@@ -101,7 +118,8 @@ def run_once(state, slot=0, slots=1):
         "duration_sec": meta["duration_sec"],
         "bytes": meta["bytes"],
     }
-    st.mark_processed(state, url)
+    if not custom:                      # разовая тема не расходует очередь страниц
+        st.mark_processed(state, url)
     st.add_episode(state, episode)
     return True
 
@@ -146,7 +164,7 @@ def main():
     # выпусков и только пока дневная норма не выполнена — поэтому несколько cron-слотов
     # в сутки (и страховочные) не создают лишнего, а второй выпуск «двойного» дня делает
     # следующий слот. FORCE=true (ручной запуск) снимает ограничения.
-    force = _force_enabled() or "--force" in sys.argv
+    force = _force_enabled() or "--force" in sys.argv or _custom_topic() is not None
     if publish_schedule.weekly_target() > 0:
         planned = publish_schedule.episodes_planned_today()
     else:                                  # старый режим: 1 в день, 1-2 дня в неделю пропуск

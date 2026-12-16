@@ -15,6 +15,14 @@ on:
         description: "Создать выпуск, даже если сегодня уже был (для тестов)"
         type: boolean
         default: false
+      topic_title:
+        description: "Разовая тема (напр. Lamborghini Paint Protection Film Installation in Dubai); пусто = обычная очередь"
+        type: string
+        default: ""
+      topic_url:
+        description: "Страница car-care.center с фактами для этой темы"
+        type: string
+        default: ""
 
 permissions:
   contents: write   # чтобы бот мог коммитить эпизоды/feed/state
@@ -58,6 +66,8 @@ jobs:
           CITY_PRIORITY: ${{ vars.CITY_PRIORITY }}
           BRAND_PRIORITY: ${{ vars.BRAND_PRIORITY }}
           FORCE: ${{ github.event.inputs.force }}
+          TOPIC_TITLE: ${{ github.event.inputs.topic_title }}
+          TOPIC_URL: ${{ github.event.inputs.topic_url }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
