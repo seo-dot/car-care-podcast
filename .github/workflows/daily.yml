@@ -2,9 +2,11 @@ name: Daily podcast episode
 
 on:
   schedule:
-    # GitHub может задержать/пропустить слот, поэтому их два. Защита от дублей в main.py
-    # гарантирует не больше одного выпуска в сутки: если утренний уже отработал —
-    # дневной просто выйдет.
+    # 10 выпусков в неделю: часть дней по 2 выпуска, остальные по 1 (недельный план в
+    # src/publish_schedule.py). Один запуск делает максимум один выпуск и только пока дневная
+    # норма не выполнена, поэтому слотов три: GitHub часто задерживает или пропускает cron,
+    # а лишний слот просто выходит.
+    - cron: "40 5 * * *"    # ~08:40 по Минску (первый выпуск дня)
     - cron: "40 9 * * *"    # ~12:40 по Минску
     - cron: "40 13 * * *"   # ~16:40 по Минску (страховка)
   workflow_dispatch:       # ручной запуск кнопкой в GitHub
@@ -13,6 +15,14 @@ on:
         description: "Создать выпуск, даже если сегодня уже был (для тестов)"
         type: boolean
         default: false
+      topic_title:
+        description: "Разовая тема (напр. Lamborghini Paint Protection Film Installation in Dubai); пусто = обычная очередь"
+        type: string
+        default: ""
+      topic_url:
+        description: "Страница car-care.center с фактами для этой темы"
+        type: string
+        default: ""
 
 permissions:
   contents: write   # чтобы бот мог коммитить эпизоды/feed/state
@@ -56,6 +66,8 @@ jobs:
           CITY_PRIORITY: ${{ vars.CITY_PRIORITY }}
           BRAND_PRIORITY: ${{ vars.BRAND_PRIORITY }}
           FORCE: ${{ github.event.inputs.force }}
+          TOPIC_TITLE: ${{ github.event.inputs.topic_title }}
+          TOPIC_URL: ${{ github.event.inputs.topic_url }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
