@@ -57,7 +57,8 @@
     "https://car-care.center/services/upholstery/car-dashboard-upholstery-repair/",
     "https://car-care.center/services/detailing/car-interior-repair/",
     "https://car-care.center/services/detailing/car-window-tinting/",
-    "https://car-care.center/services/detailing/car-sound-deadening/"
+    "https://car-care.center/services/detailing/car-sound-deadening/",
+    "https://car-care.center/services/detailing/engine-wash/"
   ],
   "episodes": [
     {
@@ -1655,6 +1656,27 @@
       "pub_date": "Thu, 17 Dec 2026 12:02:16 +0000",
       "duration_sec": 287,
       "bytes": 4601959
+    },
+    {
+      "file": "2026-12-18-engine-wash-in-dubai.mp3",
+      "video": "2026-12-18-engine-wash-in-dubai.mp4",
+      "srt": "2026-12-18-engine-wash-in-dubai.srt",
+      "title": "Engine Wash Deep Dive",
+      "description": "Car Detailing Podcast: a guest's experience with Engine Wash at Desert Diamond in Dubai: https://car-care.center/services/detailing/engine-wash/",
+      "youtube_title": "Review of Engine Wash at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/5vVzNGUUe24",
+      "plan": {
+        "story": "enthusiast",
+        "guest": "russian-expat",
+        "expert_topic": "tint-benefits",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/detailing/engine-wash/",
+      "image": "https://car-care.center/wp-content/uploads/2025/05/engine_wash_2-2.webp",
+      "pub_date": "Fri, 18 Dec 2026 11:41:38 +0000",
+      "duration_sec": 372,
+      "bytes": 5968231
     }
   ]
 }
