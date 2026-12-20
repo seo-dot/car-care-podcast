@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/car-care-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:14:22 +0000</lastBuildDate>
     <itunes:author>Desert Diamond</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/car-care-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Detailing Podcast — real customer experiences with premium car detailing at Desert Diamond in Dubai and Abu Dhabi: ceramic coating, PPF, wrapping, tinting, polishing and more. Book at https://car-care.center</itunes:summary>
+    <item>
+      <title>Leather Car Seat Repair at Desert Diamond Dubai</title>
+      <link>https://car-care.center/services/detailing/leather-car-seat-repair/</link>
+      <description>Car Detailing Podcast: a guest's experience with Leather Car Seat Repair at Desert Diamond in Dubai: https://car-care.center/services/detailing/leather-car-seat-repair/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/car-care-podcast/episodes/2026-12-20-leather-car-seat-repair-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/car-care-podcast/episodes/2026-12-20-leather-car-seat-repair-in-dubai.mp3" length="6835687" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 11:14:22 +0000</pubDate>
+      <itunes:duration>07:07</itunes:duration>
+    </item>
     <item>
       <title>Leather Upholstery Repair Experience</title>
       <link>https://car-care.center/services/detailing/car-leather-upholstery-repair/</link>
