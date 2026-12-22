@@ -64,7 +64,8 @@
     "https://car-care.center/services/detailing/car-leather-rip-repair/",
     "https://car-care.center/services/detailing/car-upholstery/",
     "https://car-care.center/services/detailing/star-roof-car-installation/",
-    "https://car-care.center/services/detailing/car-polishing/"
+    "https://car-care.center/services/detailing/car-polishing/",
+    "https://car-care.center/services/paint-protection-film/"
   ],
   "episodes": [
     {
@@ -1809,6 +1810,27 @@
       "pub_date": "Mon, 21 Dec 2026 22:04:38 +0000",
       "duration_sec": 386,
       "bytes": 6191335
+    },
+    {
+      "file": "2026-12-22-paint-protection-film-in-dubai.mp3",
+      "video": "2026-12-22-paint-protection-film-in-dubai.mp4",
+      "srt": "2026-12-22-paint-protection-film-in-dubai.srt",
+      "title": "PPF Done Right: A Saudi Enthusiast's Desert Diamond Experience",
+      "description": "Car Detailing Podcast: a guest's experience with Paint Protection Film at Desert Diamond in Dubai: https://car-care.center/services/paint-protection-film/",
+      "youtube_title": "Review of Paint Protection Film at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/3Rooz9sIlmM",
+      "plan": {
+        "story": "enthusiast",
+        "guest": "saudi-local",
+        "expert_topic": "interior-care",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/paint-protection-film/",
+      "image": "https://car-care.center/wp-content/uploads/2024/05/paint-protection-film-12-2.webp",
+      "pub_date": "Tue, 22 Dec 2026 20:10:32 +0000",
+      "duration_sec": 482,
+      "bytes": 7720423
     }
   ]
 }
