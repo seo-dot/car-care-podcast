@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/car-care-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:01:26 +0000</lastBuildDate>
     <itunes:author>Desert Diamond</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/car-care-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Detailing Podcast — real customer experiences with premium car detailing at Desert Diamond in Dubai and Abu Dhabi: ceramic coating, PPF, wrapping, tinting, polishing and more. Book at https://car-care.center</itunes:summary>
+    <item>
+      <title>Wrapped: A Content Creator's Car Transformation</title>
+      <link>https://car-care.center/services/detailing/car-wrapping/</link>
+      <description>Car Detailing Podcast: a guest's experience with Car Wrapping at Desert Diamond in Dubai: https://car-care.center/services/detailing/car-wrapping/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/car-care-podcast/episodes/2026-12-23-car-wrapping-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/car-care-podcast/episodes/2026-12-23-car-wrapping-in-dubai.mp3" length="8585959" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 13:01:26 +0000</pubDate>
+      <itunes:duration>08:56</itunes:duration>
+    </item>
     <item>
       <title>PPF Done Right: A Saudi Enthusiast's Desert Diamond Experience</title>
       <link>https://car-care.center/services/paint-protection-film/</link>
