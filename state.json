@@ -66,7 +66,8 @@
     "https://car-care.center/services/detailing/star-roof-car-installation/",
     "https://car-care.center/services/detailing/car-polishing/",
     "https://car-care.center/services/paint-protection-film/",
-    "https://car-care.center/services/detailing/car-wrapping/"
+    "https://car-care.center/services/detailing/car-wrapping/",
+    "https://car-care.center/services/detailing/pre-sale/"
   ],
   "episodes": [
     {
@@ -1853,6 +1854,27 @@
       "pub_date": "Wed, 23 Dec 2026 13:01:26 +0000",
       "duration_sec": 536,
       "bytes": 8585959
+    },
+    {
+      "file": "2026-12-24-pre-sale-car-detailing-in-dubai.mp3",
+      "video": "2026-12-24-pre-sale-car-detailing-in-dubai.mp4",
+      "srt": "2026-12-24-pre-sale-car-detailing-in-dubai.srt",
+      "title": "Pre Sale Car Detailing at Desert Diamond Dubai",
+      "description": "Car Detailing Podcast: a guest's experience with Pre Sale Car Detailing at Desert Diamond in Dubai: https://car-care.center/services/detailing/pre-sale/",
+      "youtube_title": "Review of Pre Sale Car Detailing at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/3qXxt3oiCRg",
+      "plan": {
+        "story": "new-car",
+        "guest": "french-couple",
+        "expert_topic": "swirl-marks",
+        "segment": "before-after",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/detailing/pre-sale/",
+      "image": "https://car-care.center/wp-content/uploads/2025/09/tinting-in-Dubai.webp",
+      "pub_date": "Thu, 24 Dec 2026 12:55:11 +0000",
+      "duration_sec": 360,
+      "bytes": 5765095
     }
   ]
 }
