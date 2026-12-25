@@ -67,7 +67,8 @@
     "https://car-care.center/services/detailing/car-polishing/",
     "https://car-care.center/services/paint-protection-film/",
     "https://car-care.center/services/detailing/car-wrapping/",
-    "https://car-care.center/services/detailing/pre-sale/"
+    "https://car-care.center/services/detailing/pre-sale/",
+    "https://car-care.center/services/car-wash/interior-car-cleaning/"
   ],
   "episodes": [
     {
@@ -1875,6 +1876,27 @@
       "pub_date": "Thu, 24 Dec 2026 12:55:11 +0000",
       "duration_sec": 360,
       "bytes": 5765095
+    },
+    {
+      "file": "2026-12-25-car-interior-cleaning-dubai.mp3",
+      "video": "2026-12-25-car-interior-cleaning-dubai.mp4",
+      "srt": "2026-12-25-car-interior-cleaning-dubai.srt",
+      "title": "Car Interior Cleaning Dubai: Prepping to Sell",
+      "description": "Car Detailing Podcast: a guest's experience with Car Interior Cleaning at Desert Diamond in Dubai: https://car-care.center/services/car-wash/interior-car-cleaning/",
+      "youtube_title": "Review of Car Interior Cleaning at Desert Diamond Dubai",
+      "youtube_url": "https://youtu.be/ThstnPTEtus",
+      "plan": {
+        "story": "before-sale",
+        "guest": "russian-expat",
+        "expert_topic": "maintain-coating",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://car-care.center/services/car-wash/interior-car-cleaning/",
+      "image": "https://car-care.center/wp-content/uploads/2023/07/deep_cleaning_3-1.webp",
+      "pub_date": "Fri, 25 Dec 2026 12:41:55 +0000",
+      "duration_sec": 344,
+      "bytes": 5507815
     }
   ]
 }
